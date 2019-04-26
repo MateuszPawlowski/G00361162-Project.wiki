@@ -15,8 +15,13 @@ https://github.com/MateuszPawlowski/G00361162-Project/blob/master/src/assets/img
 https://github.com/MateuszPawlowski/G00361162-Project/blob/master/src/assets/imgs/shop.PNG?raw=true
 
 https://github.com/MateuszPawlowski/G00361162-Project/blob/master/src/assets/imgs/brands.PNG?raw=true
+
 https://github.com/MateuszPawlowski/G00361162-Project/blob/master/src/assets/imgs/checkoutPage.PNG?raw=true
+
 https://github.com/MateuszPawlowski/G00361162-Project/blob/master/src/assets/imgs/login.PNG?raw=true
+
 https://github.com/MateuszPawlowski/G00361162-Project/blob/master/src/assets/imgs/aboutPage.PNG?raw=true
+
 https://github.com/MateuszPawlowski/G00361162-Project/blob/master/src/assets/imgs/contactPage.PNG?raw=true
+
 https://github.com/MateuszPawlowski/G00361162-Project/blob/master/src/assets/imgs/map.PNG?raw=true
