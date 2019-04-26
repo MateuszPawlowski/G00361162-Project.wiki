@@ -11,7 +11,9 @@ The 4 buttons consist of: 1)Shop 2)Login 3)About Us 4)Contact Us
 4)Contact Us Page, brings a page where the user is allowed to fill in some details in order to communicate with the company. There is also a Our Location, which gives the user the address of the company, the telephone number and e-mail of the company. Underneath that there is a google map with a marker of where the company is located. The map is from google map API, which is where I got my API key from.
 
 https://github.com/MateuszPawlowski/G00361162-Project/blob/master/src/assets/imgs/homePage.PNG?raw=true
+
 https://github.com/MateuszPawlowski/G00361162-Project/blob/master/src/assets/imgs/shop.PNG?raw=true
+
 https://github.com/MateuszPawlowski/G00361162-Project/blob/master/src/assets/imgs/brands.PNG?raw=true
 https://github.com/MateuszPawlowski/G00361162-Project/blob/master/src/assets/imgs/checkoutPage.PNG?raw=true
 https://github.com/MateuszPawlowski/G00361162-Project/blob/master/src/assets/imgs/login.PNG?raw=true
